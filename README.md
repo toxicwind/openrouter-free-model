@@ -88,3 +88,12 @@ Open [http://localhost:3000](http://localhost:3000) in your browser to see the r
 - `messages/`: Language files for i18n.
 - `public/`: Static assets.
 - `types/`: TypeScript type definitions.
+
+## Related Repositories
+
+| Repo | Purpose |
+|------|---------|
+| [free-ai-models](https://github.com/toxicwind/free-ai-models) | Free model data |
+| [my-ai-tools](https://github.com/toxicwind/my-ai-tools) | AI tooling configs |
+| [sniper-super-v3](https://github.com/toxicwind/sniper-super-v3) | Contract hunter |
+| [kimi-team-recon](https://github.com/toxicwind/kimi-team-recon) | Infrastructure intel |
